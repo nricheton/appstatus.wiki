@@ -1,5 +1,3 @@
-# appstatus-batch-jdbc
-
 This implementation can monitor batch for multiple JVM. Batch informations are stored in a shared database.
 
 ## Setup
